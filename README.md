@@ -33,8 +33,8 @@ After fabrication, every die on a wafer is electrically tested (wafer sort). Plo
 
 **Finding:** Near-full wafers look the worst, but they are rare. **Center and edge patterns cause about 65% of total yield loss**, so radial/edge uniformity issues (deposition, etch, CMP, edge handling) would be the first priority for yield improvement.
 
-![Yield by defect pattern](images/yield_by_pattern.png)
-![Pareto of yield loss](images/pareto.png)
+![Yield by defect pattern](yield_by_pattern.png)
+![Pareto of yield loss](pareto.png)
 
 ## Part 2: Automatic defect classification
 Designed **7 physics-based spatial features** from each wafer map:
@@ -60,7 +60,7 @@ Then classified the 9 patterns and evaluated on a held-out test set:
 
 Because every feature has a physical meaning, each prediction can be explained, unlike a black-box deep learning model.
 
-![Confusion matrix](images/confusion_matrix.png)
+![Confusion matrix](confusion_matrix.png)
 
 ## Repository structure
 ```
